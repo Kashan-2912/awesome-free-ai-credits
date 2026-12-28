@@ -172,6 +172,8 @@ Checkout-tested discount codes from official pricing or partner pages (note: exp
 - [Expired deals archive](https://aicredits.tech/deals/expired) — closed promotions kept separately with live alternatives
 - [Public JSON feed](https://aicredits.tech/api/extension-deals) — free read-only JSON endpoint (no API key or signup needed)
 
+- [dpeakm Freebies](https://dpeakm.com/freebies/) - Hand-checked free AI credits and student/startup perks guides (Chinese), expiry and card requirements verified.
+
 ## Contributing
 
 Found a new official AI credit, or spotted a dead offer? Read [CONTRIBUTING.md](./CONTRIBUTING.md), [open an issue](../../issues/new?template=submit-offer.md), or submit directly via [aicredits.tech/contact](https://aicredits.tech/contact).
