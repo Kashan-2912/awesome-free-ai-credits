@@ -190,6 +190,7 @@ function buildReadme(data) {
     "- [$0 AI coding & cloud hosting stack for solo founders](https://aicredits.tech/blog/zero-budget-ai-coding-and-hosting-stack) — commercial-safe free hosting vs hobby traps",
     "- [Free AI tools with no credit card](https://aicredits.tech/blog/free-ai-tools-no-credit-card) — verified no-card offers only",
     "- [How to tell if an AI promo code is real](https://aicredits.tech/blog/how-to-tell-ai-promo-code-real) — spotting fake coupon farms",
+    "- [Startup credit checker](https://creditable.vc/startup-credit-checker) — compare prior-credit, funding and product requirements, then download a checklist without signing up",
     "- [Expired deals archive](https://aicredits.tech/deals/expired) — closed promotions kept separately with live alternatives",
     "- [Public JSON feed](https://aicredits.tech/api/extension-deals) — free read-only JSON endpoint (no API key or signup needed)",
     "",
